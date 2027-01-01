@@ -69,6 +69,8 @@
     logo.src = `https://cdn.simpleicons.org/${slug}/dce9f7`;
     logo.alt = `${name} logo`;
     logo.loading = "lazy";
-    link.append(logo);
+    const label = document.createElement("span");
+    label.textContent = name;
+    link.append(logo, label);
   });
 })();
