@@ -157,6 +157,8 @@ footer{border-top:1px solid var(--line);padding:18px 0;color:#74839e;font-size:9
 .profile-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
 .profile-links a{display:inline-flex;gap:10px;align-items:center;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:rgba(16,30,50,.8);font-size:11px;color:#dce7f8;transition:transform .2s,border-color .2s}
 .profile-links a:hover{transform:translateY(-2px);border-color:rgba(105,229,245,.5);color:var(--cyan)}
+.payment-nav{color:var(--cyan)!important;border:1px solid rgba(105,229,245,.35);border-radius:999px;padding:8px 12px}
+.btn-payment{border:1px solid rgba(105,229,245,.48);color:var(--cyan);background:rgba(105,229,245,.06)}
 .payment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .payment-card{display:flex;gap:18px;align-items:flex-start;padding:27px}
 .payment-icon{display:grid;place-items:center;min-inline-size:48px;block-size:48px;border-radius:14px;background:rgba(105,229,245,.11);color:var(--cyan);font:700 17px "Space Grotesk",sans-serif}
