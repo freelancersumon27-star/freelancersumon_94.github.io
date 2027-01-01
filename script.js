@@ -51,4 +51,24 @@
       if (fallback) fallback.style.display = "grid";
     }, { once: true });
   }
+
+  const brandLogos = {
+    Google: "google", Microsoft: "microsoft", Meta: "meta", Amazon: "amazon", Apple: "apple",
+    IBM: "ibm", Adobe: "adobe", Canva: "canva", HubSpot: "hubspot", Salesforce: "salesforce",
+    Shopify: "shopify", LinkedIn: "linkedin", Fiverr: "fiverr", Freelancer: "freelancer", Upwork: "upwork",
+    Semrush: "semrush", Ahrefs: "ahrefs", Moz: "moz", OpenAI: "openai", Anthropic: "anthropic",
+    GitHub: "github", Vercel: "vercel", Netlify: "netlify", Hostinger: "hostinger", "Taptap Send": "taptapsend",
+    bKash: "bkash", Grameenphone: "grameenphone", BRAC: "brac", Daraz: "daraz", DBBL: "dutchbanglabank"
+  };
+  document.querySelectorAll(".brand-grid a").forEach((link) => {
+    const name = link.textContent.trim();
+    const slug = brandLogos[name];
+    if (!slug) return;
+    link.textContent = "";
+    const logo = document.createElement("img");
+    logo.src = `https://cdn.simpleicons.org/${slug}/dce9f7`;
+    logo.alt = `${name} logo`;
+    logo.loading = "lazy";
+    link.append(logo);
+  });
 })();
